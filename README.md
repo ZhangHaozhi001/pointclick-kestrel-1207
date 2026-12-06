@@ -1,8 +1,8 @@
 # Kestrel-9: Dead Air
 
-[![Kestrel-9: Dead Air](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg?utm_source=github&utm_medium=readme&utm_campaign=bounty)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=bounty)
-[![Rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/rank.svg?utm_source=github&utm_medium=readme&utm_campaign=bounty)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=bounty)
-[![Reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=bounty)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=bounty)
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/ZhangHaozhi001/pointclick-kestrel-1207/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/ZhangHaozhi001/pointclick-kestrel-1207/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
 
 An original point & click adventure for the
 [make.fun bounty “Make the best point and click game”](https://make.fun/bounty/best-point-and-click-game-20261206-2000).
